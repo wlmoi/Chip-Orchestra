@@ -1,5 +1,18 @@
 # D04 LVS Status
 
+## Current result ? December 19, 2026
+
+**PASS: fresh extraction and hierarchical transistor-level LVS match uniquely.**
+The corrected export includes the 268 physical-cell well-pin connections
+required by official CDL. Netgen reports 5,362 top-level devices and 5,367 nets
+on both sides. The submitted GDS is unchanged.
+
+Fresh logs, comparison, input hashes and markers: `2026-12-19/`.
+See `powered_netlist_correction_2026-12-19.md` for reproduction and scope.
+This does not assess or strengthen the physical PDN.
+
+## Historical September result
+
 Date: 2026-09-03  
 Design: `output/nanocgra_lite_3x3_opt`  
 Top: `NanoCGRA_Lite`
